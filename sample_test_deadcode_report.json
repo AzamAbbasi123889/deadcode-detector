@@ -1,0 +1,127 @@
+{
+  "file": "sample_test.py",
+  "total_lines": 131,
+  "dead_code_lines": 20,
+  "findings": [
+    {
+      "line": 18,
+      "category": "UNUSED_IMPORT",
+      "confidence": "HIGH",
+      "snippet": "import sys                         # UNUSED — never referenced"
+    },
+    {
+      "line": 19,
+      "category": "UNUSED_IMPORT",
+      "confidence": "HIGH",
+      "snippet": "import json                        # UNUSED — never referenced"
+    },
+    {
+      "line": 20,
+      "category": "UNUSED_IMPORT",
+      "confidence": "HIGH",
+      "snippet": "from collections import OrderedDict  # UNUSED — never referenced"
+    },
+    {
+      "line": 23,
+      "category": "UNUSED_VARIABLE",
+      "confidence": "MEDIUM",
+      "snippet": "unused_config = {\"debug\": True}     # UNUSED — assigned, never read"
+    },
+    {
+      "line": 24,
+      "category": "UNUSED_VARIABLE",
+      "confidence": "MEDIUM",
+      "snippet": "temp_data = [1, 2, 3]              # UNUSED — assigned, never read"
+    },
+    {
+      "line": 25,
+      "category": "UNUSED_VARIABLE",
+      "confidence": "MEDIUM",
+      "snippet": "magic_number = 42                  # UNUSED — assigned, never read"
+    },
+    {
+      "line": 35,
+      "category": "UNUSED_FUNCTION",
+      "confidence": "HIGH",
+      "snippet": "def helper_old():"
+    },
+    {
+      "line": 41,
+      "category": "UNUSED_FUNCTION",
+      "confidence": "HIGH",
+      "snippet": "def deprecated_calc(a, b):"
+    },
+    {
+      "line": 48,
+      "category": "UNUSED_CLASS",
+      "confidence": "HIGH",
+      "snippet": "class LegacyParser:"
+    },
+    {
+      "line": 51,
+      "category": "UNUSED_FUNCTION",
+      "confidence": "LOW",
+      "snippet": "def __init__(self):"
+    },
+    {
+      "line": 54,
+      "category": "UNUSED_FUNCTION",
+      "confidence": "HIGH",
+      "snippet": "def parse(self, text):"
+    },
+    {
+      "line": 58,
+      "category": "UNUSED_CLASS",
+      "confidence": "HIGH",
+      "snippet": "class OldFormatter:"
+    },
+    {
+      "line": 61,
+      "category": "UNUSED_FUNCTION",
+      "confidence": "HIGH",
+      "snippet": "def format(self, value):"
+    },
+    {
+      "line": 70,
+      "category": "UNREACHABLE_CODE",
+      "confidence": "HIGH",
+      "snippet": "extra = total * 2               # UNREACHABLE"
+    },
+    {
+      "line": 70,
+      "category": "UNUSED_VARIABLE",
+      "confidence": "MEDIUM",
+      "snippet": "extra = total * 2               # UNREACHABLE"
+    },
+    {
+      "line": 71,
+      "category": "UNREACHABLE_CODE",
+      "confidence": "HIGH",
+      "snippet": "print(\"This never runs\")        # UNREACHABLE"
+    },
+    {
+      "line": 78,
+      "category": "UNREACHABLE_CODE",
+      "confidence": "HIGH",
+      "snippet": "print(\"After raise\")        # UNREACHABLE"
+    },
+    {
+      "line": 87,
+      "category": "UNREACHABLE_CODE",
+      "confidence": "HIGH",
+      "snippet": "print(\"After break\")    # UNREACHABLE"
+    },
+    {
+      "line": 96,
+      "category": "DEAD_CONDITION",
+      "confidence": "HIGH",
+      "snippet": "if False:                        # DEAD_CONDITION — body never runs"
+    },
+    {
+      "line": 131,
+      "category": "UNUSED_VARIABLE",
+      "confidence": "MEDIUM",
+      "snippet": "leftover = \"this is never used\"     # UNUSED"
+    }
+  ]
+}
